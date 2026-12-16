@@ -8,10 +8,10 @@ The Advanced Research Projects Agency for Health (ARPA-H) has initiated the Auto
 
 AIR-related packages:
 ---------------------
-* Physical Testbed Development
-* In-Silico Modeling
-* Navigational & Interventional Robotic System Performance
-* AI and Overall System Performance
+* Physical Testbed : Gold-standard physical testing environment for autonomous robotic systems.
+* In-Silico Modeling: Computational testing environment for autonomous robotic systems.
+* Navigational & Interventional Robotic System Performance: Test methodologies for robotic system safety and performance assessment.
+* AI and Overall System Performance: Evaluation framework for AI-based planning, navigation, and decision-making.
 
  
 
